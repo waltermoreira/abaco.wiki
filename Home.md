@@ -1,3 +1,3 @@
 # Welcome to the abaco wiki!
 
-- Brainstorming on the design
+- [[Brainstorming on the design]]
